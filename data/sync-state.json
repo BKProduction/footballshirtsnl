@@ -15164,7 +15164,7 @@
     },
     "yema007": {
       "run": "2026-11-29",
-      "nextIndex": 2600,
+      "nextIndex": 2675,
       "total": 2778,
       "discovered": 12557,
       "pendingIds": [
@@ -20698,6 +20698,6 @@
     "dongshanstore": [],
     "aosendi": []
   },
-  "pausedAt": "2026-11-28T20:01:44.323Z",
+  "pausedAt": "2026-11-29T15:34:30.534Z",
   "pauseReason": "safe-runtime-limit"
 }
