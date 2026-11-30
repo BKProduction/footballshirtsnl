@@ -7,19 +7,38 @@ const CATALOG = "data/catalog.json";
 const STATE = "data/sync-state.json";
 
 const SOURCES = [
+  {
+    key: "tangma2088",
+    base: "https://m.tangma2088.com",
+    start: "https://m.tangma2088.com/categoryen_394.html",
+    mode: "fashion",
+    scraper: "tangma"
+  },
   { key: "minkang", base: "https://minkang.x.yupoo.com" },
   { key: "yema007", base: "https://yema007.x.yupoo.com" },
   { key: "popmo", base: "https://popmo.x.yupoo.com" },
   { key: "407131796", base: "https://407131796.x.yupoo.com" },
   { key: "yuhuaxieye1", base: "https://yuhuaxieye1.x.yupoo.com" },
   { key: "hema168", base: "https://hema168.x.yupoo.com" },
-  { key: "dachang88", base: "https://dachang88.x.yupoo.com", mode: "shoes" },
-  { key: "dongshanstore", base: "https://dongshanstore.x.yupoo.com", mode: "training" },
-  { key: "aosendi", base: "https://aosendi.x.yupoo.com", mode: "training" },
+  {
+    key: "dachang88",
+    base: "https://dachang88.x.yupoo.com",
+    mode: "shoes"
+  },
+  {
+    key: "dongshanstore",
+    base: "https://dongshanstore.x.yupoo.com",
+    mode: "training"
+  },
+  {
+    key: "aosendi",
+    base: "https://aosendi.x.yupoo.com",
+    mode: "training"
+  },
   { key: "junhaoqiumi", base: "https://junhaoqiumi.x.yupoo.com" },
-  { key: "wanli1688", base: "https://wanli1688.x.yupoo.com" },
-  { key: "tangma2088", base: "https://m.tangma2088.com", start: "https://m.tangma2088.com/categoryen_394.html", mode: "fashion", scraper: "tangma" }
+  { key: "wanli1688", base: "https://wanli1688.x.yupoo.com" }
 ];
+
 
 const RUN = new Date().toISOString().slice(0, 10);
 const BATCH = 25;
