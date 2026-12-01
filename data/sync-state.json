@@ -17330,7 +17330,7 @@
     },
     "tangma2088": {
       "run": "2026-12-01",
-      "nextIndex": 2850,
+      "nextIndex": 2900,
       "total": 9987,
       "discovered": 9987,
       "pendingIds": [
@@ -27750,6 +27750,6 @@
     "aosendi": [],
     "tangma2088": []
   },
-  "pausedAt": "2026-12-01T10:26:52.405Z",
+  "pausedAt": "2026-12-01T18:39:09.273Z",
   "pauseReason": "safe-runtime-limit"
 }
