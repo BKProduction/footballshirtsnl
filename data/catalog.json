@@ -1,8 +1,8 @@
 {
-  "lastSync": "2026-12-07T16:43:16.504Z",
-  "status": "running",
+  "lastSync": "2026-12-07T16:46:23.447Z",
+  "status": "paused",
   "currentSource": "minkang",
-  "productCount": 47026,
+  "productCount": 47018,
   "products": [
     {
       "uniqueKey": "tangma2088:381670_0",
@@ -889071,9 +889071,9 @@
       ],
       "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212246795/01.webp",
       "imageCount": 1,
-      "updatedAt": "2026-11-19T02:05:05.751Z",
+      "updatedAt": "2026-12-07T16:43:37.373Z",
       "player": "",
-      "classificationVersion": 7,
+      "classificationVersion": 8,
       "photoVersion": 12
     },
     {
@@ -891369,9 +891369,9 @@
       ],
       "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212245907/01.webp",
       "imageCount": 1,
-      "updatedAt": "2026-11-19T02:05:15.726Z",
+      "updatedAt": "2026-12-07T16:44:16.041Z",
       "player": "",
-      "classificationVersion": 7,
+      "classificationVersion": 8,
       "photoVersion": 12
     },
     {
@@ -891403,9 +891403,9 @@
       ],
       "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212246722/01.webp",
       "imageCount": 1,
-      "updatedAt": "2026-11-19T02:05:08.926Z",
+      "updatedAt": "2026-12-07T16:44:05.466Z",
       "player": "",
-      "classificationVersion": 7,
+      "classificationVersion": 8,
       "photoVersion": 12
     },
     {
@@ -939779,9 +939779,9 @@
       ],
       "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212245176/01.webp",
       "imageCount": 1,
-      "updatedAt": "2026-11-19T02:05:27.567Z",
+      "updatedAt": "2026-12-07T16:45:21.499Z",
       "player": "",
-      "classificationVersion": 7,
+      "classificationVersion": 8,
       "photoVersion": 12
     },
     {
@@ -981872,9 +981872,9 @@
       ],
       "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212245521/01.webp",
       "imageCount": 1,
-      "updatedAt": "2026-11-19T02:05:23.502Z",
+      "updatedAt": "2026-12-07T16:44:51.420Z",
       "player": "",
-      "classificationVersion": 7,
+      "classificationVersion": 8,
       "photoVersion": 12
     },
     {
@@ -1093943,74 +1093943,6 @@
     {
       "source": "minkang",
       "sourcePriority": 1,
-      "sourceId": "212241476",
-      "uniqueKey": "minkang:212241476",
-      "title": "Olympique de Marseille 1990 Away Retro Jersey S-XXL7",
-      "sourceUrl": "https://minkang.x.yupoo.com/albums/212241476",
-      "categoryId": null,
-      "collectionId": "712891",
-      "sourceCollection": "more",
-      "sourceCategory": "Ligue 1",
-      "section": "Voetbal",
-      "category": "Clubteams",
-      "subcategory": "Ligue 1",
-      "country": "",
-      "competition": "Ligue 1",
-      "club": "Marseille",
-      "season": "Seizoen onbekend",
-      "types": [
-        "Voetbalshirt"
-      ],
-      "images": [
-        "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212241476/01.webp"
-      ],
-      "sourceImages": [
-        "https://photo.yupoo.com/minkang/5249c369/medium.jpg"
-      ],
-      "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212241476/01.webp",
-      "imageCount": 1,
-      "updatedAt": "2026-11-19T02:06:07.167Z",
-      "player": "",
-      "classificationVersion": 7,
-      "photoVersion": 12
-    },
-    {
-      "source": "minkang",
-      "sourcePriority": 1,
-      "sourceId": "212240411",
-      "uniqueKey": "minkang:212240411",
-      "title": "Olympique de Marseille 1990 Home Retro Jersey S-XXL7",
-      "sourceUrl": "https://minkang.x.yupoo.com/albums/212240411",
-      "categoryId": null,
-      "collectionId": "712891",
-      "sourceCollection": "more",
-      "sourceCategory": "Ligue 1",
-      "section": "Voetbal",
-      "category": "Clubteams",
-      "subcategory": "Ligue 1",
-      "country": "",
-      "competition": "Ligue 1",
-      "club": "Marseille",
-      "season": "Seizoen onbekend",
-      "types": [
-        "Voetbalshirt"
-      ],
-      "images": [
-        "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212240411/01.webp"
-      ],
-      "sourceImages": [
-        "https://photo.yupoo.com/minkang/7bcefcf6/medium.jpg"
-      ],
-      "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212240411/01.webp",
-      "imageCount": 1,
-      "updatedAt": "2026-11-19T02:06:13.455Z",
-      "player": "",
-      "classificationVersion": 7,
-      "photoVersion": 12
-    },
-    {
-      "source": "minkang",
-      "sourcePriority": 1,
       "sourceId": "256222000",
       "uniqueKey": "minkang:256222000",
       "title": "Olympique de Marseille 26/27 Away Jersey S-4XL10",
@@ -1094584,40 +1094516,6 @@
       "updatedAt": "2026-12-07T15:24:57.449Z",
       "player": "",
       "classificationVersion": 8,
-      "photoVersion": 12
-    },
-    {
-      "source": "minkang",
-      "sourcePriority": 1,
-      "sourceId": "212240513",
-      "uniqueKey": "minkang:212240513",
-      "title": "Olympique de Marseille 1998/99 Away Retro Jersey7",
-      "sourceUrl": "https://minkang.x.yupoo.com/albums/212240513",
-      "categoryId": null,
-      "collectionId": "712891",
-      "sourceCollection": "more",
-      "sourceCategory": "Ligue 1",
-      "section": "Voetbal",
-      "category": "Clubteams",
-      "subcategory": "Ligue 1",
-      "country": "",
-      "competition": "Ligue 1",
-      "club": "Marseille",
-      "season": "1998-1999",
-      "types": [
-        "Voetbalshirt"
-      ],
-      "images": [
-        "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212240513/01.webp"
-      ],
-      "sourceImages": [
-        "https://photo.yupoo.com/minkang/b6d44bd0/medium.jpg"
-      ],
-      "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212240513/01.webp",
-      "imageCount": 1,
-      "updatedAt": "2026-11-19T02:06:08.902Z",
-      "player": "",
-      "classificationVersion": 7,
       "photoVersion": 12
     },
     {
@@ -1339721,9 +1339619,9 @@
       ],
       "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212244757/01.webp",
       "imageCount": 1,
-      "updatedAt": "2026-11-19T02:05:31.302Z",
+      "updatedAt": "2026-12-07T16:45:41.417Z",
       "player": "",
-      "classificationVersion": 7,
+      "classificationVersion": 8,
       "photoVersion": 12
     },
     {
@@ -1343010,40 +1342908,6 @@
     {
       "source": "minkang",
       "sourcePriority": 1,
-      "sourceId": "212242196",
-      "uniqueKey": "minkang:212242196",
-      "title": "Ireland 1990/92 Away Retro Jersey S-XXL7",
-      "sourceUrl": "https://minkang.x.yupoo.com/albums/212242196",
-      "categoryId": null,
-      "collectionId": "712891",
-      "sourceCollection": "more",
-      "sourceCategory": "Overig",
-      "section": "Voetbal",
-      "category": "Overig voetbal",
-      "subcategory": "Overig voetbal",
-      "country": "",
-      "competition": "Overig voetbal",
-      "club": "Overig voetbal",
-      "season": "Seizoen onbekend",
-      "types": [
-        "Voetbalshirt"
-      ],
-      "images": [
-        "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212242196/01.webp"
-      ],
-      "sourceImages": [
-        "https://photo.yupoo.com/minkang/ab39635b/medium.jpg"
-      ],
-      "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212242196/01.webp",
-      "imageCount": 1,
-      "updatedAt": "2026-11-19T02:05:59.683Z",
-      "player": "",
-      "classificationVersion": 7,
-      "photoVersion": 12
-    },
-    {
-      "source": "minkang",
-      "sourcePriority": 1,
       "sourceId": "212246196",
       "uniqueKey": "minkang:212246196",
       "title": "Ireland 1990/92 Home Retro Jersey S-XXL7",
@@ -1343070,9 +1342934,9 @@
       ],
       "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212246196/01.webp",
       "imageCount": 1,
-      "updatedAt": "2026-11-19T02:05:10.609Z",
+      "updatedAt": "2026-12-07T16:43:57.610Z",
       "player": "",
-      "classificationVersion": 7,
+      "classificationVersion": 8,
       "photoVersion": 12
     },
     {
@@ -1343138,9 +1343002,9 @@
       ],
       "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212245294/01.webp",
       "imageCount": 1,
-      "updatedAt": "2026-11-19T02:05:24.956Z",
+      "updatedAt": "2026-12-07T16:45:15.722Z",
       "player": "",
-      "classificationVersion": 7,
+      "classificationVersion": 8,
       "photoVersion": 12
     },
     {
@@ -1356988,40 +1356852,6 @@
       "updatedAt": "2026-12-04T05:18:22.617Z",
       "classificationVersion": 8,
       "player": "",
-      "photoVersion": 12
-    },
-    {
-      "source": "minkang",
-      "sourcePriority": 1,
-      "sourceId": "212243783",
-      "uniqueKey": "minkang:212243783",
-      "title": "Mexico 2010 Home Retro Jersey S-XXL7",
-      "sourceUrl": "https://minkang.x.yupoo.com/albums/212243783",
-      "categoryId": null,
-      "collectionId": "712891",
-      "sourceCollection": "more",
-      "sourceCategory": "Overig",
-      "section": "Voetbal",
-      "category": "Overig voetbal",
-      "subcategory": "Overig voetbal",
-      "country": "",
-      "competition": "Overig voetbal",
-      "club": "Overig voetbal",
-      "season": "Seizoen onbekend",
-      "types": [
-        "Voetbalshirt"
-      ],
-      "images": [
-        "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212243783/01.webp"
-      ],
-      "sourceImages": [
-        "https://photo.yupoo.com/minkang/47b87032/medium.jpg"
-      ],
-      "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212243783/01.webp",
-      "imageCount": 1,
-      "updatedAt": "2026-11-19T02:05:46.158Z",
-      "player": "",
-      "classificationVersion": 7,
       "photoVersion": 12
     },
     {
@@ -1382501,40 +1382331,6 @@
     {
       "source": "minkang",
       "sourcePriority": 1,
-      "sourceId": "212244173",
-      "uniqueKey": "minkang:212244173",
-      "title": "Retro Mexico 2010 Away S-XXL6",
-      "sourceUrl": "https://minkang.x.yupoo.com/albums/212244173",
-      "categoryId": null,
-      "collectionId": "712891",
-      "sourceCollection": "more",
-      "sourceCategory": "Overig",
-      "section": "Voetbal",
-      "category": "Overig voetbal",
-      "subcategory": "Overig voetbal",
-      "country": "",
-      "competition": "Overig voetbal",
-      "club": "Overig voetbal",
-      "season": "Seizoen onbekend",
-      "types": [
-        "Voetbalshirt"
-      ],
-      "images": [
-        "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212244173/01.webp"
-      ],
-      "sourceImages": [
-        "https://photo.yupoo.com/minkang/7b8696bd/medium.jpg"
-      ],
-      "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212244173/01.webp",
-      "imageCount": 1,
-      "updatedAt": "2026-11-19T02:05:44.903Z",
-      "player": "",
-      "classificationVersion": 7,
-      "photoVersion": 12
-    },
-    {
-      "source": "minkang",
-      "sourcePriority": 1,
       "sourceId": "209263779",
       "uniqueKey": "minkang:209263779",
       "title": "Retro Mexico 2014 Away S-XXL6",
@@ -1391989,40 +1391785,6 @@
       "updatedAt": "2026-12-04T05:04:24.677Z",
       "classificationVersion": 8,
       "player": "",
-      "photoVersion": 12
-    },
-    {
-      "source": "minkang",
-      "sourcePriority": 1,
-      "sourceId": "212243576",
-      "uniqueKey": "minkang:212243576",
-      "title": "South Africa 1998 Away Retro Jersey S-XXL8",
-      "sourceUrl": "https://minkang.x.yupoo.com/albums/212243576",
-      "categoryId": null,
-      "collectionId": "712891",
-      "sourceCollection": "more",
-      "sourceCategory": "Overig",
-      "section": "Voetbal",
-      "category": "Overig voetbal",
-      "subcategory": "Overig voetbal",
-      "country": "",
-      "competition": "Overig voetbal",
-      "club": "Overig voetbal",
-      "season": "Seizoen onbekend",
-      "types": [
-        "Voetbalshirt"
-      ],
-      "images": [
-        "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212243576/01.webp"
-      ],
-      "sourceImages": [
-        "https://photo.yupoo.com/minkang/25603f20/medium.jpg"
-      ],
-      "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212243576/01.webp",
-      "imageCount": 1,
-      "updatedAt": "2026-11-19T02:05:51.675Z",
-      "player": "",
-      "classificationVersion": 7,
       "photoVersion": 12
     },
     {
@@ -1405158,40 +1404920,6 @@
     {
       "source": "minkang",
       "sourcePriority": 1,
-      "sourceId": "212243479",
-      "uniqueKey": "minkang:212243479",
-      "title": "Wales 1976/79 Home Retro Jersey S-XXL6",
-      "sourceUrl": "https://minkang.x.yupoo.com/albums/212243479",
-      "categoryId": null,
-      "collectionId": "712891",
-      "sourceCollection": "more",
-      "sourceCategory": "Overig",
-      "section": "Voetbal",
-      "category": "Overig voetbal",
-      "subcategory": "Overig voetbal",
-      "country": "",
-      "competition": "Overig voetbal",
-      "club": "Overig voetbal",
-      "types": [
-        "Voetbalshirt"
-      ],
-      "images": [
-        "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212243479/01.webp"
-      ],
-      "sourceImages": [
-        "https://photo.yupoo.com/minkang/85757501/medium.jpg"
-      ],
-      "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212243479/01.webp",
-      "imageCount": 1,
-      "updatedAt": "2026-11-19T02:05:57.747Z",
-      "season": "Seizoen onbekend",
-      "player": "",
-      "classificationVersion": 7,
-      "photoVersion": 12
-    },
-    {
-      "source": "minkang",
-      "sourcePriority": 1,
       "sourceId": "212237760",
       "uniqueKey": "minkang:212237760",
       "title": "Wales 1982 Home Retro Jersey S-XXL6",
@@ -1405285,10 +1405013,10 @@
       ],
       "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212245746/01.webp",
       "imageCount": 1,
-      "updatedAt": "2026-11-19T02:05:20.624Z",
+      "updatedAt": "2026-12-07T16:44:45.128Z",
       "season": "Seizoen onbekend",
       "player": "",
-      "classificationVersion": 7,
+      "classificationVersion": 8,
       "photoVersion": 12
     },
     {
@@ -1410577,9 +1410305,9 @@
       ],
       "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212245980/01.webp",
       "imageCount": 1,
-      "updatedAt": "2026-11-19T02:05:12.859Z",
+      "updatedAt": "2026-12-07T16:44:10.523Z",
       "player": "",
-      "classificationVersion": 7,
+      "classificationVersion": 8,
       "photoVersion": 12
     },
     {
@@ -1410917,9 +1410645,9 @@
       ],
       "coverUrl": "https://cdn.jsdelivr.net/gh/BKProduction/footballshirtsnl@main/assets/products/minkang/212247488/01.webp",
       "imageCount": 1,
-      "updatedAt": "2026-11-19T02:05:01.861Z",
+      "updatedAt": "2026-12-07T16:43:42.254Z",
       "player": "",
-      "classificationVersion": 7,
+      "classificationVersion": 8,
       "photoVersion": 12
     },
     {
