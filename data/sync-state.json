@@ -14986,7 +14986,7 @@
     },
     "minkang": {
       "run": "2026-12-08",
-      "nextIndex": 8475,
+      "nextIndex": 8500,
       "total": 8807,
       "discovered": 10423,
       "pendingIds": [
@@ -26623,6 +26623,6 @@
     "aosendi": [],
     "tangma2088": []
   },
-  "pausedAt": "2026-12-07T16:46:23.874Z",
+  "pausedAt": "2026-12-08T18:27:35.105Z",
   "pauseReason": "safe-runtime-limit"
 }
