@@ -19370,14 +19370,22 @@
       "total": 187
     },
     "tangma2088": {
-      "run": "2026-12-13",
-      "nextIndex": 56,
-      "total": 56,
-      "discovered": 10182,
-      "pendingIds": [],
+      "run": "2026-12-14",
+      "nextIndex": 0,
+      "total": 8,
+      "discovered": 10189,
+      "pendingIds": [
+        "479271_0",
+        "479270_0",
+        "479269_0",
+        "479268_0",
+        "479146_0",
+        "479145_0",
+        "479144_0",
+        "479143_0"
+      ],
       "classificationVersion": 8,
-      "photoVersion": 12,
-      "completedAt": "2026-12-13T16:21:09.804Z"
+      "photoVersion": 12
     }
   },
   "completedAt": "2026-11-18T12:19:13.612Z",
