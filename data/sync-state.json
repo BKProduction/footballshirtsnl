@@ -3,7 +3,7 @@
   "sources": {
     "407131796": {
       "run": "2026-12-21",
-      "nextIndex": 12600,
+      "nextIndex": 12625,
       "total": 13274,
       "discovered": 22768,
       "pendingIds": [
@@ -16127,6 +16127,6 @@
     "aosendi": [],
     "tangma2088": []
   },
-  "pausedAt": "2026-12-20T13:17:47.741Z",
+  "pausedAt": "2026-12-21T14:06:01.587Z",
   "pauseReason": "safe-runtime-limit"
 }
