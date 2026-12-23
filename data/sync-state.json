@@ -43,7 +43,7 @@
     },
     "dachang88": {
       "run": "2026-12-23",
-      "nextIndex": 150,
+      "nextIndex": 175,
       "total": 810,
       "discovered": 810,
       "pendingIds": [
@@ -1389,6 +1389,6 @@
     "aosendi": [],
     "tangma2088": []
   },
-  "pausedAt": "2026-12-22T14:08:52.494Z",
+  "pausedAt": "2026-12-23T14:02:28.332Z",
   "pauseReason": "safe-runtime-limit"
 }
