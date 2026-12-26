@@ -23,7 +23,7 @@
     },
     "yema007": {
       "run": "2026-12-26",
-      "nextIndex": 325,
+      "nextIndex": 350,
       "total": 3170,
       "discovered": 12585,
       "pendingIds": [
@@ -4561,6 +4561,6 @@
     "aosendi": [],
     "tangma2088": []
   },
-  "pausedAt": "2026-12-25T14:15:12.127Z",
+  "pausedAt": "2026-12-26T13:56:46.440Z",
   "pauseReason": "safe-runtime-limit"
 }
